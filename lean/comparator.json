@@ -1,0 +1,28 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "theorem_names": [
+    "Landau.maxwell_shells",
+    "Landau.master_static",
+    "Landau.uniform_static",
+    "Landau.moderate_landau_rates",
+    "Landau.maxwell_relaxation",
+    "Landau.very_soft_relaxation",
+    "Landau.coulomb_relaxation",
+    "Landau.soft_moment_bounds",
+    "Landau.pancake_uniform",
+    "Landau.Sharp.finite_optimal",
+    "Landau.Bath.nonlinear_optimal",
+    "Landau.coulomb_endpoints",
+    "Landau.moderate_propagation",
+    "Landau.landau_flow",
+    "Landau.seven_particle",
+    "Landau.continuum_results"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
