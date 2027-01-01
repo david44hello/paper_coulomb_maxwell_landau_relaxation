@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2027-01-01 12:55:06 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `9821b00dcd9d6a7da7641a54d169eb9db6349d611c526e692296e536661a9e0e`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2027-01-01 12:55:04 UTC** (signed by DigiCert, serial `0x743AB1A7F2B185CABF6FCF37A87D7BD5`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2027-01-01 12:55 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #982618 at 2027-01-01 12:57:52 UTC** (block hash `000000000000000000023149736ae5d5725ba32ea5d202b2bbd9e00c0a7630f5`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -1054,13 +1054,13 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `9821b00dcd9d6a7da7641a54d169eb9db6349d611c526e692296e536661a9e0e`) at **`2027-01-01 12:55:04 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `9821b00dcd9d6a7da7641a54d169eb9db6349d611c526e692296e536661a9e0e`) — **Pending Bitcoin confirmation — submitted 2027-01-01 12:55 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `9821b00dcd9d6a7da7641a54d169eb9db6349d611c526e692296e536661a9e0e`) — **Confirmed in Bitcoin block #982618 at `2027-01-01 12:57:52 UTC`** (block `000000000000000000023149736ae5d5725ba32ea5d202b2bbd9e00c0a7630f5`).
 
 ## How Anyone Can Independently Verify This Proof
 
 1. **Check that the artifact files match the signed manifest:**
    ```bash
-   sha256sum -c timestamps/lean_v1/SHA256SUMS.txt
+   sha256sum -c SHA256SUMS.txt
    ```
 2. **Verify the OpenTimestamps Bitcoin proof (no installation required):**
    - Drag and drop `SHA256SUMS.txt` and `SHA256SUMS.txt.ots` onto **https://opentimestamps.org**
